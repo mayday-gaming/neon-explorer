@@ -1,78 +1,84 @@
+<div align="center">
+
+<img src="docs/cover.jpg" alt="A white interceptor among the stars, with the radar and the flight manual on the HUD" width="860">
+
 # Neon Explorer 3D
 
-A browser-based 3D space shooter built with [Three.js](https://threejs.org/) and [Vite](https://vitejs.dev/). Fly a neon-lit interceptor through a procedurally generated solar system, engage alien threats, and push your ship to the limit with quantum boost and warp jumps.
+**Fly a neon-lit interceptor through a procedurally generated solar system.**
 
-![Neon Explorer Screenshot](https://raw.githubusercontent.com/lucamaggio/neon-explorer/main/screenshot.png)
+![Not online yet: run it locally](https://img.shields.io/badge/not_online_yet-run_it_locally-00b3c7?style=for-the-badge)
+
+![version: 0.1.0](https://img.shields.io/badge/version-0.1.0-3f8f88) ![platform: desktop](https://img.shields.io/badge/platform-desktop-555) [![licence: MIT](https://img.shields.io/badge/licence-MIT-34476e)](LICENSE)
+
+</div>
+
+A browser 3D space shooter: fly, fight alien threats and push your engines to warp.
 
 ## Features
 
-- **Quaternion-based flight model** — smooth pitch, yaw, roll and barrel rolls
-- **Combat system** — laser weapons with projectile physics and hit detection against alien ships
-- **Tactical HUD** — radar sweep, planet markers, alien threat indicators, speed readout
-- **Two camera modes** — third-person chase cam and first-person cockpit view
-- **Post-processing** — ACES filmic tone mapping + Unreal bloom glow
-- **Procedural environments** — 20,000-star skybox, 7 planets with canvas-generated textures, 1,500-asteroid belt, 15 alien fighters
-- **Engine audio** — Web Audio API synthesized engine noise and laser sound effects
-- **Physics** — inertia, deceleration, collision bounce, shield flash
-
-## Getting Started
-
-### Prerequisites
-
-- [Node.js](https://nodejs.org/) v18 or later
-
-### Install & Run
-
-```bash
-npm install
-npm run dev
-```
-
-Then open `http://localhost:5173` in your browser.
-
-### Build for Production
-
-```bash
-npm run build
-npm run preview
-```
+- **Quaternion-based flight**: smooth pitch, yaw, roll and barrel rolls
+- **Combat**: laser weapons with projectile physics and hit detection against alien ships
+- **Tactical HUD**: radar sweep, planet markers, alien threat indicators, speed readout
+- **Two cameras**: third-person chase cam and first-person cockpit
+- **Post-processing**: ACES filmic tone mapping and Unreal bloom
+- **Procedural space**: a 20,000-star skybox, 7 planets with generated textures, a 1,500-asteroid belt and 15 alien fighters
+- Synthesised engine noise and laser sounds, inertia, collision bounce and shield flash
 
 ## Controls
 
 | Action | Key |
-|---|---|
-| Thrust Forward / Backward | `W` / `S` |
-| Yaw Left / Right | `A` / `D` |
-| Pitch Up / Down | `↑` / `↓` |
-| Barrel Roll | `Q` / `E` |
-| Quantum Boost | `Shift` |
-| Warp Jump | `Space` |
-| Cruise Control | `C` |
-| Auto-Level | `X` |
-| Fire Laser | `Left Mouse` / `L` |
-| Toggle Camera | `V` |
-| Toggle Controls Panel | `I` |
+| --- | --- |
+| Thrust forward / backward | `W` / `S` |
+| Yaw left / right | `A` / `D` |
+| Pitch up / down | `↑` / `↓` |
+| Barrel roll | `Q` / `E` |
+| Quantum boost | `Shift` |
+| Warp jump | `Space` |
+| Cruise control | `C` |
+| Auto-level | `X` |
+| Fire laser | Left mouse / `L` |
+| Toggle camera | `V` |
+| Toggle the controls panel | `I` |
 
-## Project Structure
+## Run it locally
 
-```
-neon-explorer/
-├── index.html          # Entry point and HUD markup
-├── package.json
-└── src/
-    ├── main.js         # Scene setup, render loop, camera logic
-    ├── player.js       # Ship physics, weapons, input, audio
-    ├── environment.js  # Starfield, planets, asteroids, aliens
-    ├── hud.js          # Tactical markers and planet info updates
-    └── style.css       # HUD and UI styles
+You need Node 18 or later.
+
+```bash
+npm install
+npm run dev       # http://localhost:5173
+npm run build && npm run preview
 ```
 
-## Tech Stack
+## Built with
 
-- **[Three.js](https://threejs.org/)** — 3D rendering, post-processing
-- **[Vite](https://vitejs.dev/)** — dev server and bundler
-- **Web Audio API** — procedural engine and weapon sounds
+- [three.js](https://threejs.org) and [Vite](https://vitejs.dev)
+- Web Audio for the engine and lasers
 
-## License
+## Project layout
 
-MIT
+```
+index.html          entry point and HUD markup
+src/main.js         scene setup, render loop, camera logic
+src/player.js       ship physics, weapons, input, audio
+src/environment.js  starfield, planets, asteroids, aliens
+src/hud.js          tactical markers and planet info
+src/style.css       HUD and UI styles
+```
+
+## Changelog and authors
+
+- What changed in each version: [CHANGELOG.md](CHANGELOG.md)
+- Who made what, and the work by others it uses: [AUTHORS.md](AUTHORS.md)
+
+## Licence
+
+Released under the MIT licence: see [LICENSE](LICENSE).
+
+---
+
+<div align="center">
+
+<sub>Part of <a href="https://mayday-gaming.github.io/"><b>Mayday Gaming</b></a>, hand-made games that run in the browser · made by <a href="https://github.com/its-me-mayday">Luca Maggio</a></sub>
+
+</div>
